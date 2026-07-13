@@ -41,11 +41,11 @@ For installation, there are 2 primary ways of adding vConsole to a project:
 #### Method 1: Using npm (Recommended)
 
 ```bash
-$ npm install vconsole
+$ npm install @jojotechs/vconsole
 ```
 
 ```javascript
-import VConsole from 'vconsole';
+import VConsole from '@jojotechs/vconsole';
 
 const vConsole = new VConsole();
 // or init with options
@@ -61,17 +61,17 @@ vConsole.destroy();
 #### Method 2: Using CDN in HTML:
 
 ```html
-<script src="https://unpkg.com/vconsole@latest/dist/vconsole.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@jojotechs/vconsole@3.16.0/dist/vconsole.min.js"></script>
 <script>
   // VConsole will be exported to `window.VConsole` by default.
   var vConsole = new window.VConsole();
 </script>
 ```
 
-Available CDN:
+Available CDN (pin the version in production):
 
-- https://unpkg.com/vconsole@latest/dist/vconsole.min.js
-- https://cdn.jsdelivr.net/npm/vconsole@latest/dist/vconsole.min.js
+- https://cdn.jsdelivr.net/npm/@jojotechs/vconsole@3.16.0/dist/vconsole.min.js
+- https://unpkg.com/@jojotechs/vconsole@3.16.0/dist/vconsole.min.js
 
 ---
 

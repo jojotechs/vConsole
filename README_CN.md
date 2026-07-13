@@ -41,13 +41,13 @@ vConsole 是框架无关的，可以在 Vue、React 或其他任何框架中使�
 #### 方法一：使用 npm（推荐）
 
 ```bash
-$ npm install vconsole
+$ npm install @jojotechs/vconsole
 ```
 
 Import 并初始化后，即可使用 `console.log` 功能，如 Chrome devtools 上一样。
 
 ```javascript
-import VConsole from 'vconsole';
+import VConsole from '@jojotechs/vconsole';
 
 const vConsole = new VConsole();
 // 或者使用配置参数来初始化，详情见文档
@@ -63,17 +63,17 @@ vConsole.destroy();
 #### 方法二：使用 CDN 直接插入到 HTML
 
 ```html
-<script src="https://unpkg.com/vconsole@latest/dist/vconsole.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@jojotechs/vconsole@3.16.0/dist/vconsole.min.js"></script>
 <script>
   // VConsole 默认会挂载到 `window.VConsole` 上
   var vConsole = new window.VConsole();
 </script>
 ```
 
-可用的 CDN：
+可用 CDN（生产环境请固定版本）：
 
-- https://unpkg.com/vconsole@latest/dist/vconsole.min.js
-- https://cdn.jsdelivr.net/npm/vconsole@latest/dist/vconsole.min.js
+- https://cdn.jsdelivr.net/npm/@jojotechs/vconsole@3.16.0/dist/vconsole.min.js
+- https://unpkg.com/@jojotechs/vconsole@3.16.0/dist/vconsole.min.js
 
 ---
 

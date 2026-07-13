@@ -1,8 +1,8 @@
 {
-  "name": "vconsole",
-  "version": "3.16.0-alpha",
+  "name": "@jojotechs/vconsole",
+  "version": "3.16.0",
   "description": "A lightweight, extendable front-end developer tool for mobile web page.",
-  "homepage": "https://github.com/Tencent/vConsole",
+  "homepage": "https://github.com/jojotechs/vConsole",
   "files": [
     "dist/*",
     "build/vendor.d.ts",
@@ -33,7 +33,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Tencent/vConsole.git"
+    "url": "git+https://github.com/jojotechs/vConsole.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jojotechs/vConsole/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
   },
   "dependencies": {
     "@babel/runtime": "^7.17.2",

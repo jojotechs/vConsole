@@ -1,7 +1,8 @@
 English | [简体中文](./CHANGELOG_CN.md)
 
-## 3.16.0 (2026-??-??)
+## 3.16.0 (2026-07-13)
 
+- `Chore` Publish `@jojotechs/vconsole` from `Tencent/vConsole` `dev` at `de7026d`.
 - `Feat(Log)` Add support for `console.timeLog()`. (issue #681, PR #684)
 - `Feat(Network)` Capture static resource requests (images, scripts, stylesheets, fonts, etc.) via `PerformanceObserver` and display them in the Network panel. (issue #708)
 - `Feat(Network)` Add WebSocket support: display connections in the Network panel with sent/received messages. (issue #688)

@@ -1,7 +1,8 @@
 [English](./CHANGELOG.md) | 简体中文
 
-## 3.16.0 (2026-??-??)
+## 3.16.0 (2026-07-13)
 
+- `Chore` 基于 `Tencent/vConsole` `dev` 的 `de7026d` 发布 `@jojotechs/vconsole`。
 - `Feat(Log)` 新增对 `console.timeLog()` 的支持。(issue #681, PR #684)
 - `Feat(Network)` 通过 `PerformanceObserver` 捕获静态资源请求（图片、脚本、样式表、字体等）并在 Network 面板中展示。(issue #708)
 - `Feat(Network)` 新增 WebSocket 支持：在 Network 面板中展示 WebSocket 连接及收发消息。(issue #688)
